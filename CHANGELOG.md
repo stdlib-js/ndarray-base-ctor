@@ -4,12 +4,13 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-29)
+## Unreleased (2026-12-30)
 
 <section class="features">
 
 ### Features
 
+-   [`8213776`](https://github.com/stdlib-js/stdlib/commit/82137761bb1b5eaa4b099f717685fc0234574fe7) - add float16 dtype support to `ndarray/base/ctor` [(#15356)](https://github.com/stdlib-js/stdlib/pull/15356)
 -   [`793a38c`](https://github.com/stdlib-js/stdlib/commit/793a38c29f31677807e0cf6748f1ca54fbbef4ec) - add `toLocaleString` method to `ndarray/base/ctor` [(#9435)](https://github.com/stdlib-js/stdlib/pull/9435)
 
 </section>
@@ -35,6 +36,7 @@
 
 <details>
 
+-   [`8213776`](https://github.com/stdlib-js/stdlib/commit/82137761bb1b5eaa4b099f717685fc0234574fe7) - **feat:** add float16 dtype support to `ndarray/base/ctor` [(#15356)](https://github.com/stdlib-js/stdlib/pull/15356) _(by Divyanshu, Athan Reines)_
 -   [`99bc6bd`](https://github.com/stdlib-js/stdlib/commit/99bc6bd767f1846de3bca0d5d8577bed6d38a044) - **docs:** fix comment typo [(#17982)](https://github.com/stdlib-js/stdlib/pull/17982) _(by Philipp Burckhardt)_
 -   [`489e3ab`](https://github.com/stdlib-js/stdlib/commit/489e3ab218cb5c6da7ade17cddd942303ab5585f) - **fix:** account for \"empty\" 0d ndarrays _(by Athan Reines)_
 -   [`c53a29f`](https://github.com/stdlib-js/stdlib/commit/c53a29fc1e8048c4a4454d7a806d7ea1d2e6f326) - **test:** add test case for accessor array buffers _(by Athan Reines)_
@@ -54,9 +56,10 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Divyanshu
 -   Muhammad Haris
 -   Philipp Burckhardt
 
